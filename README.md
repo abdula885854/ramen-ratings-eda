@@ -10,7 +10,7 @@ to find out!
 ## Key Findings
 - **Japan** has the most ramen brands by far
 - **Cup** ramen is the most popular style worldwide
--  The average ramen rating is **X stars** out of 5
+-  The average ramen rating is **4 stars** out of 5
 -  The highest rated ramens are mostly from **Japan & South Korea**
 
 ---
